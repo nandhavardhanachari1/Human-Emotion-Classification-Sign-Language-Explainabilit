@@ -1,170 +1,234 @@
 
 <div align="center">
 
-# Human Emotion Classification & Sign Language Detection
+# HUMAN EMOTION CLASSIFICATION
+# & SIGN LANGUAGE DETECTION
 
-### An Integrated Deep Learning and Computer Vision System with Explainable AI
+### An Integrated Deep Learning and Computer Vision System
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3.9%2B-blue?logo=python" />
-  <img src="https://img.shields.io/badge/TensorFlow-Deep%20Learning-orange?logo=tensorflow" />
-  <img src="https://img.shields.io/badge/OpenCV-Computer%20Vision-green?logo=opencv" />
-  <img src="https://img.shields.io/badge/AI-Computer%20Vision-purple" />
-  <img src="https://img.shields.io/badge/Project-Academic-success" />
-</p>
+**Real-Time Emotion Recognition | Sign Language Classification | Explainable AI**
 
-**Real-Time Facial Emotion Recognition | Sign Language Classification | Combined AI Detection**
+<br>
+
+<img src="https://img.shields.io/badge/Python-3.9%2B-blue?logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/TensorFlow-Deep%20Learning-orange?logo=tensorflow&logoColor=white" />
+<img src="https://img.shields.io/badge/OpenCV-Computer%20Vision-green?logo=opencv&logoColor=white" />
+<img src="https://img.shields.io/badge/Deep%20Learning-CNN-purple" />
+<img src="https://img.shields.io/badge/Domain-Artificial%20Intelligence-black" />
+
+<br><br>
+
+**Bridging Human Communication and Artificial Intelligence Through Visual Recognition**
 
 </div>
 
 ---
 
-## About the Project
+# 1. Project Overview
 
-The **Human Emotion Classification and Sign Language Detection** project is an integrated Artificial Intelligence application that combines facial emotion recognition and hand gesture classification using Deep Learning and Computer Vision.
+Human communication involves facial expressions and hand gestures. Recognizing these visual signals can help develop more accessible and intelligent human-computer interaction systems.
 
-The system processes webcam input to identify facial expressions and recognize sign-language alphabet gestures. Its combined detection module brings both capabilities together in a single application.
+The **Human Emotion Classification and Sign Language Detection with Explainability** project is an integrated AI-based application that combines facial emotion classification and sign-language gesture recognition using Deep Learning and Computer Vision.
 
-The project explores the application of AI in accessible communication, visual recognition, and human-computer interaction.
+The system processes visual input from a webcam, identifies facial expressions, classifies hand gestures, and displays the corresponding predictions. Its combined detection module brings both recognition capabilities into a single application.
 
-## Key Features
+The project focuses on exploring real-time visual recognition and the potential of explainable AI techniques for interpreting model predictions.
 
-| Feature | Description |
+# 2. Project Highlights
+
+| Module | Functionality |
 |---|---|
-| Facial Emotion Recognition | Identifies facial expressions using a trained CNN model |
-| Sign Language Detection | Classifies hand gestures into sign-language alphabet classes |
-| Combined Detection | Performs emotion and sign classification in one application |
-| Face Detection | Detects facial regions using OpenCV Haar Cascade |
-| Real-Time Processing | Processes live webcam input |
-| Prediction Visualization | Displays predicted labels and confidence scores where supported |
-| Explainable AI | Supports integration of model interpretation techniques |
+| Emotion Recognition | Classifies facial expressions using a trained Deep Learning model |
+| Sign Language Recognition | Identifies hand gestures and predicts sign-language classes |
+| Combined Recognition | Integrates emotion and sign predictions in one application |
+| Face Detection | Uses OpenCV Haar Cascade |
+| Image Processing | Prepares webcam input for model inference |
+| Prediction Display | Shows predicted labels and confidence scores where supported |
+| Explainable AI | Provides a foundation for interpreting model predictions |
 
-## Project Output Screenshots
+# 3. Project Demonstration
 
-### 1. Sign Language Detection
+## Combined Emotion and Sign Language Detection
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/64a8d37d-e294-481f-8469-94bc6c660b46" width="90%" alt="Sign Language Detection Output 1"/>
-</p>
+The combined module brings both recognition capabilities together in one application.
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/87024656-d7ed-44f2-8697-494d484d7fc8" width="90%" alt="Sign Language Detection Output 2"/>
-</p>
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/30527a2c-78aa-4aa2-8e15-6b30f6609e16" width="95%" alt="Combined Emotion and Sign Language Detection"/>
+  <p><em>Figure 1: Combined Emotion and Sign Language Detection Output</em></p>
+</div>
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/18bf020f-facb-4c98-bca8-2ab5e79ec9d7" width="90%" alt="Sign Language Detection Output 3"/>
-</p>
+# 4. Project Output Gallery
 
-### 2. Human Emotion Detection
+The following screenshots demonstrate the individual recognition modules and combined application.
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/ec55faae-c220-4128-9bea-6257078c3372" width="90%" alt="Human Emotion Detection Output 1"/>
-</p>
+## 4.1 Sign Language Detection
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/df1c6a2c-0c38-4a52-988d-0de0aa01e05a" width="90%" alt="Human Emotion Detection Output 2"/>
-</p>
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/87024656-d7ed-44f2-8697-494d484d7fc8" width="95%" alt="Sign Language Detection Output 1"/>
+  <p><em>Figure 2: Sign Language Recognition</em></p>
+</div>
 
-### 3. Combined Emotion and Sign Language Detection
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/18bf020f-facb-4c98-bca8-2ab5e79ec9d7" width="95%" alt="Sign Language Detection Output 2"/>
+  <p><em>Figure 3: Sign Language Classification Result</em></p>
+</div>
 
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/30527a2c-78aa-4aa2-8e15-6b30f6609e16" width="90%" alt="Combined Emotion and Sign Language Detection"/>
-</p>
+## 4.2 Human Emotion Detection
 
-## Technology Stack
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/ec55faae-c220-4128-9bea-6257078c3372" width="95%" alt="Human Emotion Detection Output 1"/>
+  <p><em>Figure 4: Facial Emotion Recognition</em></p>
+</div>
 
-| Technology | Purpose |
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/df1c6a2c-0c38-4a52-988d-0de0aa01e05a" width="95%" alt="Human Emotion Detection Output 2"/>
+  <p><em>Figure 5: Emotion Classification Result</em></p>
+</div>
+
+## 4.3 Additional Sign Language Detection Output
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/64a8d37d-e294-481f-8469-94bc6c660b46" width="95%" alt="Additional Sign Language Detection Output"/>
+  <p><em>Figure 6: Additional Sign Language Recognition Result</em></p>
+</div>
+
+# 5. Technology Stack
+
+| Technology | Role in the Project |
 |---|---|
-| Python | Application development |
-| TensorFlow / Keras | Deep Learning and model inference |
-| OpenCV | Image processing and webcam access |
-| NumPy | Numerical operations |
-| CNN | Image classification |
-| Haar Cascade | Face detection |
-| Matplotlib | Visualization |
+| Python | Main programming language |
+| TensorFlow | Deep Learning framework |
+| Keras | Neural network model development and inference |
+| OpenCV | Webcam access and image processing |
+| NumPy | Numerical computations |
+| CNN | Image classification architecture |
+| Haar Cascade | Facial region detection |
+| Matplotlib | Data visualization |
 
-## System Architecture
+# 6. System Architecture
 
 ```text
-             WEBCAM INPUT
-                   |
-                   v
-          IMAGE PREPROCESSING
-                   |
-          +--------+--------+
-          |                 |
-          v                 v
-    FACE DETECTION     HAND GESTURE INPUT
-          |                 |
-          v                 v
-    FACE CROPPING      IMAGE PROCESSING
-          |                 |
-          v                 v
-    EMOTION CNN        SIGN LANGUAGE CNN
-          |                 |
-          v                 v
-    EMOTION LABEL      SIGN PREDICTION
-          |                 |
-          +--------+--------+
-                   |
-                   v
-          COMBINED OUTPUT
-                   |
-                   v
-          RESULT VISUALIZATION
+                 WEBCAM INPUT
+                       |
+                       v
+               IMAGE PREPROCESSING
+                       |
+              +--------+--------+
+              |                 |
+              v                 v
+        FACE DETECTION     HAND GESTURE INPUT
+              |                 |
+              v                 v
+        FACE EXTRACTION    HAND IMAGE PROCESSING
+              |                 |
+              v                 v
+        EMOTION MODEL      SIGN LANGUAGE MODEL
+              |                 |
+              v                 v
+        EMOTION LABEL       SIGN PREDICTION
+              |                 |
+              +--------+--------+
+                       |
+                       v
+              COMBINED PREDICTION
+                       |
+                       v
+                RESULT DISPLAY
 ```
 
-## Project Structure
+# 7. How the System Works
+
+## 7.1 Facial Emotion Classification
+
+1. Capture a frame using the webcam.
+2. Detect the face using the Haar Cascade classifier.
+3. Extract the detected facial region.
+4. Convert the face image to grayscale.
+5. Resize and normalize the image according to the trained model's input requirements.
+6. Pass the processed image to the emotion classification model.
+7. Display the predicted emotion.
+
+## 7.2 Sign Language Classification
+
+1. Capture the webcam frame.
+2. Prepare the hand gesture image.
+3. Resize and normalize the input image.
+4. Pass the processed image to the trained sign-language model.
+5. Map the model output to its corresponding class label.
+6. Display the predicted sign.
+
+## 7.3 Combined Detection
+
+The combined application integrates both trained models into a unified recognition workflow.
+
+The application processes facial and hand gesture information and displays the corresponding emotion and sign-language predictions within one interface.
+
+**Implementation consideration:** If the sign-language model was trained on isolated hand images, the combined application should detect and crop the hand region before classification.
+
+# 8. Project Directory Structure
+
+The following structure illustrates the intended organization. Adjust the file paths to match the actual repository.
 
 ```text
 Human-Emotion-Classification-Sign-Language-Explainability/
 │
 ├── data/
+│   └── sign_language/
+│
 ├── models/
+│   ├── emotion_model.h5
+│   └── sign_language_model.h5
+│
 ├── src/
 │   ├── emotion_webcam.py
 │   ├── sign_language_webcam.py
 │   └── combined_webcam.py
 │
 ├── outputs/
+│   ├── combined_detection.png
 │   ├── emotion_detection.png
 │   ├── emotion_detection.png (2).png
 │   ├── sign_language_detection.png
 │   ├── sign_language_detection.png (2).png
-│   ├── sign_language_detection.png (3).png
-│   └── combined_detection.png
+│   └── sign_language_detection.png (3).png
 │
 ├── app.py
 ├── run_webcam.py
 ├── train_sign_model.py
 ├── test_model.py
 ├── requirements.txt
+├── .gitignore
 └── README.md
 ```
 
-*Note: This structure is illustrative. Adjust filenames and locations to match the actual repository.*
+# 9. Installation and Setup
 
-## Installation and Setup
+## Prerequisites
 
-### 1. Clone the repository
+- Python 3.9 or a version compatible with the installed TensorFlow release.
+- Webcam or camera device.
+- Windows, Linux, or another compatible operating system.
+- Required trained model files.
+
+## Step 1: Clone the Repository
 
 ```bash
 git clone https://github.com/nandhavardhanachari1/Human-Emotion-Classification-Sign-Language-Explainability.git
 ```
 
-### 2. Navigate to the project directory
+## Step 2: Navigate to the Project
 
 ```bash
 cd Human-Emotion-Classification-Sign-Language-Explainability
 ```
 
-### 3. Create a virtual environment
+## Step 3: Create a Virtual Environment
 
 ```bash
 python -m venv venv
 ```
 
-### 4. Activate the environment
+## Step 4: Activate the Environment
 
 **Windows PowerShell**
 
@@ -178,69 +242,45 @@ python -m venv venv
 venv\Scripts\activate
 ```
 
-### 5. Install dependencies
+## Step 5: Install Dependencies
 
 ```bash
 pip install tensorflow opencv-python numpy matplotlib
 ```
 
-Alternatively:
+Alternatively, install from the requirements file:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-## Running the Application
+# 10. Running the Application
 
-Run the scripts from the project root directory. Adjust the commands to match your actual file locations.
+Execute the appropriate Python script from the repository root.
 
-**Emotion Detection**
+### Emotion Detection
 
 ```bash
 python src/emotion_webcam.py
 ```
 
-**Sign Language Detection**
+### Sign Language Detection
 
 ```bash
 python src/sign_language_webcam.py
 ```
 
-**Combined Emotion and Sign Language Detection**
+### Combined Emotion and Sign Language Detection
 
 ```bash
 python src/combined_webcam.py
 ```
 
-If `app.py` or `run_webcam.py` is the actual application entry point, use the appropriate command instead.
+If the project uses `app.py` or `run_webcam.py` as its actual entry point, use the corresponding command instead.
 
-Press **Q** to close the webcam window.
+**Note:** Press `Q` to close the webcam window if supported by the application.
 
-## How the System Works
-
-### Emotion Recognition
-
-1. Capture a webcam frame.
-2. Detect the face using Haar Cascade.
-3. Extract and preprocess the facial region.
-4. Pass the processed image to the trained emotion model.
-5. Display the predicted emotion.
-
-### Sign Language Recognition
-
-1. Capture webcam input.
-2. Prepare the hand gesture image.
-3. Resize and normalize the image according to model requirements.
-4. Perform prediction using the trained sign-language model.
-5. Map the output to its corresponding sign class.
-
-### Combined Detection
-
-The combined module loads both trained models and performs emotion and sign-language predictions in a unified application.
-
-**Implementation consideration:** If the sign-language model was trained using cropped hand images, the combined application must crop the hand region before prediction.
-
-## Model and Dataset Information
+# 11. Model and Dataset Information
 
 The project uses trained Deep Learning models for facial emotion classification and sign-language recognition.
 
@@ -249,67 +289,90 @@ Expected model files:
 - `emotion_model.h5`
 - `sign_language_model.h5`
 
-The actual model paths must match the paths configured in the Python scripts.
+The actual model paths must match the configuration in the Python scripts.
 
-**Important:** The sign-language model's class-index mapping and preprocessing steps must remain consistent with the training configuration.
+### Dataset Considerations
 
-Large datasets, virtual environments, and oversized model files should not be committed directly to GitHub. Provide separate download instructions where necessary.
+- Use the appropriate facial emotion dataset for model training.
+- Use the corresponding sign-language image dataset.
+- Maintain the original class-to-index mapping.
+- Apply the same preprocessing during training and inference.
 
-## Explainable AI
+Large datasets, virtual environments, and oversized model files should not be committed directly to GitHub. Provide separate download instructions when necessary.
 
-Explainability is an important aspect of developing transparent AI systems.
+# 12. Explainable Artificial Intelligence
 
-Possible techniques for this project include:
+Explainable AI aims to make Deep Learning predictions easier to interpret.
 
-- Grad-CAM visualization for CNN-based image predictions.
-- Feature activation visualization.
-- Visual interpretation of image regions influencing model predictions.
+Potential approaches for this project include:
 
-Only claim an explainability technique as implemented after integrating and testing it in the application.
+- **Grad-CAM:** Visualizes image regions contributing to CNN predictions.
+- **Feature Visualization:** Helps inspect learned neural network representations.
+- **Prediction Analysis:** Examines the model's output and confidence scores.
 
-## Applications
+These techniques should only be described as implemented features after they have been integrated and tested with the actual models.
 
-- Assistive communication systems.
-- Sign-language learning applications.
+# 13. Applications
+
+- Assistive communication technologies.
+- Sign-language learning systems.
 - Human-computer interaction.
-- Facial expression analysis.
-- Computer Vision research.
-- AI-based accessibility solutions.
+- Facial expression classification.
+- AI-based accessibility applications.
+- Computer Vision and Deep Learning research.
 
-## Limitations
+# 14. Limitations
 
-- Recognition performance depends on training data and image quality.
-- Lighting and camera positioning can affect predictions.
-- Only classes represented in the training data can be recognized.
-- Static gesture classification does not provide full continuous sign-language translation.
-- Model confidence is not a guarantee of prediction correctness.
-- Facial expression predictions should not be treated as definitive measurements of a person's internal emotional state.
+- Recognition quality depends on the training dataset and model performance.
+- Lighting, camera quality, background, and positioning can affect predictions.
+- The system recognizes only classes represented in the training data.
+- Static gesture classification does not automatically translate continuous sign-language sentences.
+- Model confidence scores do not guarantee prediction correctness.
+- Facial expressions should not be treated as definitive measurements of a person's internal emotional state.
 
-## Future Enhancements
+# 15. Future Enhancements
 
-- Develop a professional web-based dashboard.
-- Improve hand detection and gesture segmentation.
+- Develop a modern web-based dashboard.
+- Integrate hand detection and gesture-region extraction.
 - Support dynamic sign-language recognition.
-- Integrate Grad-CAM-based explainability.
-- Add text-to-speech functionality.
-- Improve model accuracy and real-time performance.
-- Expand the training datasets.
+- Implement and evaluate Grad-CAM explainability.
+- Add voice and text-to-speech functionality.
+- Improve real-time inference performance.
+- Expand and balance training datasets.
 - Support additional sign languages.
 
-## Author
+# 16. Contributing
 
-**Nandhavardhan Achari**
+Contributions, suggestions, and improvements are welcome.
 
-GitHub: [@nandhavardhanachari1](https://github.com/nandhavardhanachari1)
+Before submitting changes, verify:
 
-## Repository
+- Model input dimensions and preprocessing.
+- Model paths and dataset paths.
+- Class-label mappings.
+- Webcam compatibility.
+- Prediction output and screenshot accuracy.
 
-[Human Emotion Classification & Sign Language Detection with Explainability](https://github.com/nandhavardhanachari1/Human-Emotion-Classification-Sign-Language-Explainability)
+# 17. Author
+
+<div align="center">
+
+### Nandhavardhan Achari
+
+**Artificial Intelligence | Deep Learning | Computer Vision**
+
+[GitHub Profile](https://github.com/nandhavardhanachari1)
+
+[Project Repository](https://github.com/nandhavardhanachari1/Human-Emotion-Classification-Sign-Language-Explainability)
+
+</div>
 
 ---
 
 <div align="center">
 
-**Developed using Python, Deep Learning and Computer Vision**
+**HUMAN EMOTION CLASSIFICATION & SIGN LANGUAGE DETECTION**
+
+*Combining Artificial Intelligence and Computer Vision for Accessible Human Communication.*
 
 </div>
